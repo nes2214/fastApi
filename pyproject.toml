@@ -1,0 +1,26 @@
+[project]
+name = "doctor"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "argon2-cffi>=25.1.0",
+    "asyncpg",
+    "boto3>=1.41.3",
+    "cryptography>=46.0.3",
+    "db>=0.1.1",
+    "fastapi[standard]>=0.121.1",
+    "jwt>=1.4.0",
+    "loguru>=0.7.3",
+    "minio>=7.2.19",
+    "pwdlib>=0.3.0",
+    "pydantic>=2.12.4",
+    "pydantic-settings>=2.12.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.2",
+]
+

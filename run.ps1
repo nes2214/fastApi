@@ -1,0 +1,1 @@
+uv run --env-file .env app/main.py
